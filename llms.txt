@@ -1,0 +1,10 @@
+# Growway Beauty Store
+
+> Online beauty store. Orders are placed on WhatsApp. Advance payment only.
+
+## Pages
+- [Home](https://growwayglobal.netlify.app/): Store home page
+
+## Contact
+- WhatsApp: +923131115998
+- Email: fahmidamahar21@gmail.com
